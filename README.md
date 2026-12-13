@@ -1,0 +1,1 @@
+Gecici video aktarimi. Silinecek.
